@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>METABOLIC RESET 360 - Vianett</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fdf9f1; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(16, 185, 129, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+        }
+    </style>
+</head>
+<body class="text-slate-600 antialiased pb-20">
+
+    <!-- HEADER / BRANDING (Tonos Pastel Verdes) -->
+    <header class="bg-emerald-50 py-12 px-6 relative overflow-hidden border-b border-emerald-100">
+        <div class="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-lime-100 via-transparent to-transparent"></div>
+        <div class="max-w-4xl mx-auto relative z-10 flex flex-col md:flex-row justify-between items-center md:items-end gap-6">
+            <div>
+                <p class="text-emerald-500 font-bold tracking-widest text-sm uppercase mb-2">Nutrizian Clinic</p>
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-2 text-emerald-900">METABOLIC <span class="text-emerald-600">RESET 360</span></h1>
+                <p class="text-emerald-700 font-medium text-lg">Plan de Nutrición Clínica</p>
+            </div>
+            <div class="text-right bg-white/60 p-4 rounded-2xl backdrop-blur-md border border-emerald-100 w-full md:w-auto shadow-sm">
+                <h2 class="text-2xl font-bold text-emerald-900">Vianett Caso Lazcano</h2>
+                <p class="text-emerald-600 text-sm mt-1 flex items-center justify-end gap-2 font-medium">
+                    <i data-lucide="calendar" class="w-4 h-4"></i> Tercera Consulta: 23 de Abril 2026
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 -mt-6 relative z-20 space-y-8">
+        
+        <!-- INFO PACIENTE Y MACROS -->
+        <section class="glass-card rounded-3xl p-6 md:p-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8 border-b border-emerald-50 pb-8">
+                <div>
+                    <p class="text-emerald-400 text-xs font-bold uppercase tracking-wider">Nacimiento</p>
+                    <p class="font-semibold text-emerald-800">30/06/1982</p>
+                </div>
+                <div>
+                    <p class="text-emerald-400 text-xs font-bold uppercase tracking-wider">Peso</p>
+                    <p class="font-semibold text-emerald-800">78 kg</p>
+                </div>
+                <div>
+                    <p class="text-emerald-400 text-xs font-bold uppercase tracking-wider">Estatura</p>
+                    <p class="font-semibold text-emerald-800">165 cm</p>
+                </div>
+                <div>
+                    <p class="text-teal-500 text-xs font-bold uppercase tracking-wider">Próxima Consulta</p>
+                    <p class="font-bold text-teal-700">23 de Mayo</p>
+                </div>
+            </div>
+
+            <!-- OBJETIVOS DIARIOS -->
+            <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-emerald-800"><i data-lucide="target" class="text-teal-400"></i> Tus Metas Diarias</h3>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="bg-amber-50/50 p-4 rounded-2xl border border-amber-100 text-center">
+                    <p class="text-amber-600 font-bold text-sm mb-1">Carbohidratos</p>
+                    <p class="text-2xl font-black text-amber-700">173g</p>
+                    <p class="text-xs text-amber-500 font-medium">693 kcal</p>
+                </div>
+                <div class="bg-lime-50/50 p-4 rounded-2xl border border-lime-100 text-center">
+                    <p class="text-lime-600 font-bold text-sm mb-1">Proteínas</p>
+                    <p class="text-2xl font-black text-lime-700">99g</p>
+                    <p class="text-xs text-lime-600 font-medium">396 kcal</p>
+                </div>
+                <div class="bg-yellow-50/50 p-4 rounded-2xl border border-yellow-100 text-center">
+                    <p class="text-yellow-600 font-bold text-sm mb-1">Lípidos (Grasas)</p>
+                    <p class="text-2xl font-black text-yellow-700">62g</p>
+                    <p class="text-xs text-yellow-500 font-medium">561 kcal</p>
+                </div>
+                <div class="bg-emerald-50 p-4 rounded-2xl border border-emerald-200 text-center shadow-inner">
+                    <p class="text-emerald-700 font-bold text-sm mb-1">Total Diario</p>
+                    <p class="text-2xl font-black text-emerald-600">1650</p>
+                    <p class="text-xs text-emerald-500 font-medium">kcal</p>
+                </div>
+                <div class="bg-teal-50/50 p-4 rounded-2xl border border-teal-100 text-center">
+                    <p class="text-teal-600 font-bold text-sm mb-1">Hidratación</p>
+                    <i data-lucide="droplets" class="w-6 h-6 mx-auto text-teal-400 mb-1"></i>
+                    <p class="text-lg font-black text-teal-700">2.3 L</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BIENVENIDA -->
+        <section class="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl p-8 text-emerald-900 shadow-sm border border-emerald-100">
+            <h2 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                <i data-lucide="sparkles" class="text-lime-500"></i>
+                ¡Bienvenida a tu Fase de Recomposición Metabólica!
+            </h2>
+            <div class="space-y-4 text-emerald-800 leading-relaxed font-medium">
+                <p>
+                    Este mes, tu plan está diseñado con un objetivo de <strong>1650 kcal</strong>, enfocándonos en un objetivo dual: desarrollo de masa muscular y pérdida de grasa corporal.
+                </p>
+                <p>
+                    Tus laboratorios muestran que vamos por excelente camino con valores normales en casi todo. Ahora, nuestra misión estratégica es <strong>reducir ese nivel de colesterol</strong> y, lo más importante, <strong>convertir tu cuerpo en una máquina eficiente para procesar la energía.</strong>
+                </p>
+                <p class="text-lg text-emerald-900 font-bold italic border-l-4 border-lime-300 bg-white/50 p-4 rounded-r-xl mt-4">
+                    "No solo buscamos bajar un número en la báscula, buscamos que tu metabolismo trabaje a tu favor para que te sientas con más energía y vitalidad que nunca. ¡Vamos por ese Bio-Reset!"
+                </p>
+            </div>
+        </section>
+
+        <!-- LOS 3 PILARES -->
+        <section class="space-y-6">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-extrabold text-emerald-900">Tus 3 Pilares Científicos</h2>
+                <p class="text-emerald-600 mt-2">Para evitar que la glucosa vuelva a subir y mantener tus resultados a largo plazo.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Pilar 1 -->
+                <div class="glass-card p-6 rounded-3xl relative overflow-hidden group hover:-translate-y-1 transition-transform border-lime-100">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-lime-50 rounded-bl-full -z-10 transition-transform"></div>
+                    <div class="w-12 h-12 bg-white border border-lime-100 text-lime-600 rounded-2xl flex items-center justify-center mb-4 shadow-sm">
+                        <i data-lucide="dumbbell" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-800 mb-2">1. El Músculo como tu "Seguro de Vida"</h3>
+                    <p class="text-emerald-700 text-sm leading-relaxed">
+                        La glucosa sube cuando no tiene a dónde ir. Al entrenar fuerza, construimos "bodegas" de almacenamiento. Entre más músculo tengas, más eficiente será tu cuerpo para absorber el azúcar de la sangre.
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="glass-card p-6 rounded-3xl relative overflow-hidden group hover:-translate-y-1 transition-transform border-emerald-200 bg-emerald-50/30">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-emerald-50 rounded-bl-full -z-10 transition-transform"></div>
+                    <div class="w-12 h-12 bg-white border border-emerald-100 text-emerald-500 rounded-2xl flex items-center justify-center mb-4 shadow-sm">
+                        <i data-lucide="list-ordered" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-800 mb-2">2. El Orden de tus Alimentos</h3>
+                    <p class="text-emerald-700 text-sm leading-relaxed mb-3">
+                        El orden en que comes sí altera tu glucosa. Seguiremos esta regla:
+                    </p>
+                    <div class="bg-white rounded-xl p-3 text-xs font-bold text-emerald-700 flex flex-col gap-2 border border-emerald-100 shadow-sm">
+                        <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-emerald-400"></div> 1º Vegetales / Fibra</span>
+                        <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-teal-400"></div> 2º Proteínas y Grasas</span>
+                        <span class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-amber-400"></div> 3º Carbohidratos al final</span>
+                    </div>
+                    <p class="text-emerald-700 text-sm leading-relaxed mt-3">
+                        La fibra crea una "malla" en tu intestino que ralentiza la entrada de azúcar al torrente sanguíneo.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="glass-card p-6 rounded-3xl relative overflow-hidden group hover:-translate-y-1 transition-transform border-teal-100">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-teal-50 rounded-bl-full -z-10 transition-transform"></div>
+                    <div class="w-12 h-12 bg-white border border-teal-100 text-teal-500 rounded-2xl flex items-center justify-center mb-4 shadow-sm">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-800 mb-2">3. Suplementación Estratégica</h3>
+                    <p class="text-emerald-700 text-sm leading-relaxed">
+                        La creatina no es solo para el gimnasio; es una herramienta metabólica. Ayuda a activar los transportadores GLUT4 permitiendo que la glucosa entre al músculo de forma mucho más rápida y natural.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIEMPOS CLAVE -->
+        <section class="glass-card rounded-3xl p-6 md:p-8 mt-8 border-t-4 border-t-lime-300">
+            <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 text-emerald-900">
+                <i data-lucide="clock" class="text-lime-500"></i> Tus Tiempos Clave (4 Comidas)
+            </h2>
+            
+            <div class="space-y-4">
+                <div class="bg-white border border-emerald-50 rounded-2xl p-5 shadow-sm flex flex-col md:flex-row gap-4 items-start md:items-center hover:border-amber-100 transition-colors">
+                    <div class="bg-amber-50 text-amber-500 p-3 rounded-xl shrink-0 border border-amber-100">
+                        <i data-lucide="sunrise" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-emerald-800">Pre-Snack <span class="text-sm font-normal text-emerald-600">(antes del ejercicio)</span></h4>
+                        <p class="text-emerald-700 mt-1"><strong>1 Fruta</strong> (ej. manzana/plátano) + <strong>1 Grasa con Proteína</strong> (ej. nueces o almendras).</p>
+                        <p class="text-sm text-amber-600 font-medium mt-1 flex items-center gap-1"><i data-lucide="check" class="w-4 h-4"></i> Te dará energía sin pesadez para entrenar.</p>
+                    </div>
+                </div>
+
+                <div class="bg-emerald-50/50 border border-emerald-100 rounded-2xl p-5 shadow-sm flex flex-col md:flex-row gap-4 items-start md:items-center">
+                    <div class="bg-emerald-100 text-emerald-600 p-3 rounded-xl shrink-0 border border-emerald-200">
+                        <i data-lucide="coffee" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-emerald-900">Desayuno <span class="text-sm font-bold text-emerald-600">(¡Post-Fuerza, el más importante!)</span></h4>
+                        <p class="text-emerald-700 mt-1">Debe venir bien cargado porque es después de entrenar para recuperar músculo:</p>
+                        <div class="flex flex-wrap gap-2 mt-3">
+                            <span class="bg-white px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 border border-emerald-100 shadow-sm">1 Fruta</span>
+                            <span class="bg-white px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 border border-emerald-100 shadow-sm">2 Verduras</span>
+                            <span class="bg-white px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 border border-emerald-100 shadow-sm">2 Cereales</span>
+                            <span class="bg-white px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 border border-emerald-100 shadow-sm">3 Proteínas</span>
+                            <span class="bg-white px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 border border-emerald-100 shadow-sm">1 Grasa</span>
+                            <span class="bg-white px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 border border-emerald-100 shadow-sm">1 Lácteo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-emerald-50 rounded-2xl p-5 shadow-sm flex flex-col md:flex-row gap-4 items-start md:items-center hover:border-teal-100 transition-colors">
+                    <div class="bg-teal-50 text-teal-500 p-3 rounded-xl shrink-0 border border-teal-100">
+                        <i data-lucide="sun" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-emerald-800">El resto de tu día</h4>
+                        <p class="text-emerald-700 mt-1">Distribuye tus fichas restantes estrictamente en tu <strong>Comida y Cena</strong>, asegurando siempre incluir la regla de verduras y fibra primero.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRACKER INTERACTIVO DIARIO -->
+        <section id="interactive-tracker" class="mt-12"></section>
+
+        <!-- TABLAS DE ALIMENTOS ESTRATÉGICAS -->
+        <section class="mt-12">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-extrabold text-emerald-900">Tus Alimentos Estratégicos</h2>
+                <p class="text-emerald-600 mt-2">Opciones clave para cumplir tus dos grandes metas de este mes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Tabla Colesterol / Fibra -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-emerald-100 shadow-sm">
+                    <div class="bg-emerald-100 p-5 text-emerald-900 flex items-center gap-3 border-b border-emerald-200">
+                        <div class="bg-white p-2 rounded-lg shadow-sm">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-emerald-500"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg leading-tight">Poderosos contra el Colesterol</h3>
+                            <p class="text-emerald-700 text-xs font-medium">Altos en fibra soluble (Escobas metabólicas)</p>
+                        </div>
+                    </div>
+                    <div class="p-0 bg-white">
+                        <table class="w-full text-sm text-left">
+                            <thead class="bg-emerald-50/50 text-emerald-600 uppercase text-[10px] tracking-widest font-bold">
+                                <tr>
+                                    <th class="px-6 py-4">Alimento</th>
+                                    <th class="px-6 py-4">Porción (1 Eq)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-emerald-50">
+                                <tr class="hover:bg-emerald-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Avena en hojuelas (Cereal)</td>
+                                    <td class="px-6 py-4 text-emerald-600">1/3 de taza (cruda)</td>
+                                </tr>
+                                <tr class="hover:bg-emerald-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Lentejas / Frijoles</td>
+                                    <td class="px-6 py-4 text-emerald-600">1/2 taza (cocidos)</td>
+                                </tr>
+                                <tr class="hover:bg-emerald-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Nopal (Verdura)</td>
+                                    <td class="px-6 py-4 text-emerald-600">1 taza (cocido/asado)</td>
+                                </tr>
+                                <tr class="hover:bg-emerald-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Manzana / Pera</td>
+                                    <td class="px-6 py-4 text-emerald-600">1 pieza (¡Con cáscara!)</td>
+                                </tr>
+                                <tr class="hover:bg-emerald-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Chía o Linaza (Grasa)</td>
+                                    <td class="px-6 py-4 text-emerald-600">1 cucharada sopera</td>
+                                </tr>
+                                <tr class="hover:bg-emerald-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Aguacate (Grasa)</td>
+                                    <td class="px-6 py-4 text-emerald-600">1/3 de pieza</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla Músculo / Proteína -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-lime-100 shadow-sm">
+                    <div class="bg-lime-100 p-5 text-emerald-900 flex items-center gap-3 border-b border-lime-200">
+                        <div class="bg-white p-2 rounded-lg shadow-sm">
+                            <i data-lucide="biceps-flexed" class="w-5 h-5 text-lime-500"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg leading-tight">Constructores de Músculo</h3>
+                            <p class="text-emerald-700 text-xs font-medium">Proteínas magras de alto valor biológico</p>
+                        </div>
+                    </div>
+                    <div class="p-0 bg-white">
+                        <table class="w-full text-sm text-left">
+                            <thead class="bg-lime-50/50 text-emerald-600 uppercase text-[10px] tracking-widest font-bold">
+                                <tr>
+                                    <th class="px-6 py-4">Alimento</th>
+                                    <th class="px-6 py-4">Porción (1 Eq)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-lime-50">
+                                <tr class="hover:bg-lime-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Pechuga de Pollo</td>
+                                    <td class="px-6 py-4 text-emerald-600">30g (~1/4 de palma)</td>
+                                </tr>
+                                <tr class="hover:bg-lime-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Pescado Blanco / Salmón</td>
+                                    <td class="px-6 py-4 text-emerald-600">40g / 30g</td>
+                                </tr>
+                                <tr class="hover:bg-lime-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Huevo entero</td>
+                                    <td class="px-6 py-4 text-emerald-600">1 pieza</td>
+                                </tr>
+                                <tr class="hover:bg-lime-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Claras de Huevo</td>
+                                    <td class="px-6 py-4 text-emerald-600">2 piezas (1/4 taza)</td>
+                                </tr>
+                                <tr class="hover:bg-lime-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Queso Panela / Requesón</td>
+                                    <td class="px-6 py-4 text-emerald-600">40g / 3 Cucharadas</td>
+                                </tr>
+                                <tr class="hover:bg-lime-50/30 transition-colors">
+                                    <td class="px-6 py-4 font-semibold text-emerald-800">Yogurt Griego (Lácteo)</td>
+                                    <td class="px-6 py-4 text-emerald-600">1 taza (Sin azúcar)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SUPLEMENTOS (Diseño Claro / Nutrióloga) -->
+        <section class="mt-12 bg-white border border-emerald-100 rounded-3xl p-8 text-emerald-900 relative shadow-sm">
+            <div class="relative z-10">
+                <h2 class="text-3xl font-extrabold mb-6 flex items-center gap-3 text-emerald-800">
+                    <div class="bg-emerald-50 p-2 rounded-xl">
+                        <i data-lucide="pill" class="text-emerald-400 w-6 h-6"></i>
+                    </div>
+                    Tu Suplementación Diaria
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Omega 3 -->
+                    <div class="bg-amber-50/30 border border-amber-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 bg-white shadow-sm text-amber-400 rounded-xl flex items-center justify-center mb-4 border border-amber-50">
+                            <i data-lucide="droplet" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-xl mb-2 text-emerald-900">Omega 3</h3>
+                        <p class="text-emerald-700 text-sm leading-relaxed">Fundamental para reducir la inflamación celular y apoyar tu salud cardiovascular (clave para controlar el colesterol).</p>
+                    </div>
+
+                    <!-- Creatina Birdman -->
+                    <div class="bg-emerald-50/30 border border-emerald-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col sm:flex-row gap-5 items-center">
+                        <div class="w-full sm:w-1/3 shrink-0">
+                            <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=400&q=80" 
+                                 alt="" 
+                                 class="rounded-xl object-cover w-full h-32 border border-white shadow-sm">
+                        </div>
+                        <div class="w-full sm:w-2/3">
+                            <h3 class="font-bold text-xl mb-3 text-emerald-900">Creatina Birdman</h3>
+                            
+                            <!-- Etiqueta de Dosis Destacada -->
+                            <div class="bg-white text-emerald-700 text-xs font-extrabold px-3 py-2 rounded-lg inline-flex items-center gap-2 mb-3 border border-emerald-200 shadow-sm">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-lime-500"></i>
+                                Dosis: 1 Scoop al día
+                            </div>
+                            
+                            <p class="text-emerald-700 text-sm leading-relaxed">
+                                Mezcla tu scoop en agua. Tómala <strong>diario</strong> para saturar el músculo y mantener la energía celular.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="mt-12 text-center text-emerald-500 text-sm pb-8 font-medium">
+            <p>Diseñado exclusivamente para Vianett por Nutrióloga Ziannia Rosas.</p>
+            <p class="mt-1">Cualquier duda con tus equivalentes, ¡escríbeme!</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // --- DATA Y LÓGICA PARA EL TRACKER INTERACTIVO (COLORES PASTEL) ---
+        const GROUPS = {
+            F: { id: 'F', name: 'Frutas', emoji: '🍎', total: 3, icon: 'apple', color: 'text-emerald-600', bg: 'bg-emerald-50', border: 'border-emerald-200' },
+            V: { id: 'V', name: 'Verduras', emoji: '🥦', total: 4, icon: 'carrot', color: 'text-green-600', bg: 'bg-green-50', border: 'border-green-200' },
+            C: { id: 'C', name: 'Cereales', emoji: '🌾', total: 5, icon: 'wheat', color: 'text-amber-600', bg: 'bg-amber-50', border: 'border-amber-200' },
+            L: { id: 'L', name: 'Leguminosas', emoji: '🫘', total: 1, icon: 'circle-dot', color: 'text-yellow-600', bg: 'bg-yellow-50', border: 'border-yellow-200' },
+            OAb: { id: 'OAb', name: 'Prot Baja', emoji: '🐟', total: 5, icon: 'fish', color: 'text-teal-600', bg: 'bg-teal-50', border: 'border-teal-200' },
+            OAm: { id: 'OAm', name: 'Prot Mod', emoji: '🥚', total: 4, icon: 'egg', color: 'text-lime-600', bg: 'bg-lime-50', border: 'border-lime-200' },
+            Ld: { id: 'Ld', name: 'Lácteo', emoji: '🥛', total: 1, icon: 'milk', color: 'text-emerald-500', bg: 'bg-emerald-50', border: 'border-emerald-200' },
+            G: { id: 'G', name: 'Grasas', emoji: '🥑', total: 4, icon: 'droplet', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-200' },
+            Gp: { id: 'Gp', name: 'Semillas', emoji: '🥜', total: 1, icon: 'flame', color: 'text-lime-600', bg: 'bg-lime-50', border: 'border-lime-200' },
+        };
+
+        // 4 COMIDAS EXACTAS CON TEMAS PASTEL Y EMOJIS
+        const MEALS = [
+            {
+                id: 'pre', name: 'Pre-Snack', time: 'Antes de entrenar', theme: 'bg-amber-50 text-amber-800 border-b border-amber-100', icon: 'sunrise', iconColor: 'text-amber-500',
+                portions: [
+                    { id: 'pre-1', type: 'F', label: '1 Fruta (ej. manzana/plátano)' },
+                    { id: 'pre-2', type: 'Gp', label: '1 Grasa c/Prot (nueces/almendras)' }
+                ]
+            },
+            {
+                id: 'desayuno', name: 'Desayuno', time: 'Después de entrenar', theme: 'bg-emerald-50 text-emerald-900 border-b border-emerald-100', icon: 'coffee', iconColor: 'text-emerald-500',
+                portions: [
+                    { id: 'des-1', type: 'F', label: '1 Fruta' },
+                    { id: 'des-2', type: 'V', label: '1 Verdura' },
+                    { id: 'des-3', type: 'V', label: '1 Verdura' },
+                    { id: 'des-4', type: 'C', label: '1 Cereal' },
+                    { id: 'des-5', type: 'C', label: '1 Cereal' },
+                    { id: 'des-6', type: 'OAm', label: '1 Prot. Mod (ej. huevo)' },
+                    { id: 'des-7', type: 'OAm', label: '1 Prot. Mod (ej. huevo)' },
+                    { id: 'des-8', type: 'OAm', label: '1 Prot. Mod (ej. huevo)' },
+                    { id: 'des-9', type: 'G', label: '1 Grasa' },
+                    { id: 'des-10', type: 'Ld', label: '1 Lácteo Descremado' }
+                ]
+            },
+            {
+                id: 'comida', name: 'Comida', time: 'Tarde', theme: 'bg-teal-50 text-teal-900 border-b border-teal-100', icon: 'sun', iconColor: 'text-teal-500',
+                portions: [
+                    { id: 'com-1', type: 'C', label: '1 Cereal' },
+                    { id: 'com-2', type: 'C', label: '1 Cereal' },
+                    { id: 'com-3', type: 'V', label: '1 Verdura' },
+                    { id: 'com-4', type: 'V', label: '1 Verdura' },
+                    { id: 'com-5', type: 'OAb', label: '1 Prot. Baja Grasa' },
+                    { id: 'com-6', type: 'OAb', label: '1 Prot. Baja Grasa' },
+                    { id: 'com-7', type: 'OAb', label: '1 Prot. Baja Grasa' },
+                    { id: 'com-8', type: 'OAb', label: '1 Prot. Baja Grasa' },
+                    { id: 'com-9', type: 'L', label: '1 Leguminosa' },
+                    { id: 'com-10', type: 'G', label: '1 Grasa' },
+                    { id: 'com-11', type: 'G', label: '1 Grasa' }
+                ]
+            },
+            {
+                id: 'cena', name: 'Cena', time: 'Noche', theme: 'bg-lime-50 text-lime-900 border-b border-lime-100', icon: 'moon', iconColor: 'text-lime-600',
+                portions: [
+                    { id: 'cen-1', type: 'C', label: '1 Cereal' },
+                    { id: 'cen-2', type: 'OAb', label: '1 Prot. Baja Grasa' },
+                    { id: 'cen-3', type: 'OAm', label: '1 Prot. Moderada' },
+                    { id: 'cen-4', type: 'G', label: '1 Grasa' },
+                    { id: 'cen-5', type: 'F', label: '1 Fruta' }
+                ]
+            }
+        ];
+
+        let checkedItems = JSON.parse(localStorage.getItem('vianet_tracker_v3')) || {};
+
+        window.togglePortion = function(id) {
+            if(checkedItems[id]) {
+                delete checkedItems[id];
+            } else {
+                checkedItems[id] = true;
+            }
+            localStorage.setItem('vianet_tracker_v3', JSON.stringify(checkedItems));
+            renderTracker();
+        };
+
+        window.resetDay = function() {
+            if(confirm('¿Segura que deseas limpiar todos tus registros de hoy?')) {
+                checkedItems = {};
+                localStorage.removeItem('vianet_tracker_v3');
+                renderTracker();
+            }
+        };
+
+        function getConsumedTotals() {
+            let totals = { F: 0, V: 0, C: 0, L: 0, OAb: 0, OAm: 0, Ld: 0, G: 0, Gp: 0 };
+            MEALS.forEach(meal => {
+                meal.portions.forEach(p => {
+                    if (checkedItems[p.id]) {
+                        totals[p.type]++;
+                    }
+                });
+            });
+            return totals;
+        }
+
+        function renderTracker() {
+            const container = document.getElementById('interactive-tracker');
+            if (!container) return;
+            
+            const totals = getConsumedTotals();
+
+            // DASHBOARD HTML
+            let html = `
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-extrabold text-emerald-900">Tu Checklist Diario 🎯</h2>
+                <p class="text-emerald-600 mt-2">Toca cada recuadro conforme vayas comiendo para llenar tus anillos.</p>
+            </div>
+            
+            <div class="glass-card p-6 rounded-3xl border border-emerald-100 shadow-sm mb-8 relative">
+                <button onclick="resetDay()" class="absolute top-4 right-4 p-2 bg-emerald-50 text-emerald-600 rounded-full hover:bg-emerald-100 hover:rotate-180 transition-all duration-300" title="Reiniciar día">
+                    <i data-lucide="rotate-ccw" class="w-5 h-5"></i>
+                </button>
+                <div class="grid grid-cols-3 md:grid-cols-5 gap-y-6 gap-x-2 mt-4">
+            `;
+
+            Object.values(GROUPS).forEach(g => {
+                const consumed = totals[g.id];
+                const isComplete = consumed === g.total;
+                const progress = (consumed / g.total) * 100;
+                const strokeColor = g.color.replace('text-', 'stroke-');
+
+                html += `
+                <div class="flex flex-col items-center">
+                    <div class="relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full mb-1 transition-all duration-300 ${isComplete ? g.bg : 'bg-white border-2 border-slate-100 shadow-sm'}">
+                        <i data-lucide="${g.icon}" class="w-5 h-5 sm:w-6 sm:h-6 transition-all ${isComplete ? g.color : 'text-slate-300'}"></i>
+                        ${!isComplete ? `
+                        <svg class="absolute top-0 left-0 w-full h-full transform -rotate-90 drop-shadow-sm" viewBox="0 0 36 36">
+                            <circle cx="18" cy="18" r="16" fill="none" class="stroke-transparent" stroke-width="3"></circle>
+                            <circle cx="18" cy="18" r="16" fill="none" pathLength="100" class="transition-all duration-700 ease-out ${strokeColor}" stroke-width="3" stroke-dasharray="${progress}, 100" stroke-linecap="round"></circle>
+                        </svg>
+                        ` : `
+                        <div class="absolute -top-1 -right-1 bg-emerald-400 text-white rounded-full p-1 shadow-sm transform scale-110">
+                            <i data-lucide="check" class="w-3 h-3 text-white"></i>
+                        </div>
+                        `}
+                    </div>
+                    <span class="text-[9px] sm:text-[11px] font-bold text-emerald-800 text-center leading-tight w-full truncate px-1">${g.emoji} ${g.name}</span>
+                    <span class="text-[10px] sm:text-xs font-black ${isComplete ? 'text-emerald-500' : 'text-slate-400'}">${consumed} / ${g.total}</span>
+                </div>
+                `;
+            });
+
+            html += `</div></div><div class="space-y-6">`;
+
+            // COMIDAS HTML
+            MEALS.forEach(meal => {
+                html += `
+                <section class="bg-white rounded-[2rem] shadow-sm border border-emerald-100 overflow-hidden transform transition hover:shadow-md">
+                    <div class="${meal.theme} px-6 py-4 flex justify-between items-center">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-white p-2 rounded-xl shadow-sm border border-white/50">
+                                <i data-lucide="${meal.icon}" class="w-6 h-6 ${meal.iconColor}"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-extrabold tracking-tight">${meal.name}</h3>
+                                <p class="opacity-80 text-sm font-medium">${meal.time}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                `;
+
+                meal.portions.forEach(portion => {
+                    const isChecked = checkedItems[portion.id];
+                    const g = GROUPS[portion.type];
+                    
+                    const btnClass = isChecked 
+                        ? 'bg-slate-50 border-slate-200 shadow-inner scale-[0.98] opacity-70' 
+                        : `bg-white ${g.border} hover:bg-slate-50 hover:shadow-sm hover:scale-[1.02]`;
+                    
+                    const iconBoxClass = isChecked ? 'bg-slate-200 border-slate-300' : `${g.bg} border-white shadow-sm`;
+                    const textClass = isChecked ? 'text-slate-400 line-through decoration-slate-300 decoration-2 font-medium' : 'font-bold text-emerald-900';
+                    const subTextClass = isChecked ? 'text-slate-400' : g.color;
+
+                    html += `
+                    <button onclick="togglePortion('${portion.id}')" class="group flex items-center text-left p-3 rounded-2xl border transition-all duration-300 w-full ${btnClass}">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full mr-3 border flex-shrink-0 transition-all duration-300 ${iconBoxClass}">
+                            ${isChecked 
+                                ? '<i data-lucide="check" class="text-slate-400 w-5 h-5"></i>' 
+                                : `<i data-lucide="${g.icon}" class="${g.color} w-5 h-5"></i>`
+                            }
+                        </div>
+                        <div class="flex-1">
+                            <span class="text-sm block transition-all duration-300 ${textClass}">${portion.label}</span>
+                            <span class="text-[10px] uppercase tracking-wider font-bold mt-0.5 block ${subTextClass}">${g.name}</span>
+                        </div>
+                    </button>
+                    `;
+                });
+
+                html += `</div></div></section>`;
+            });
+
+            html += `</div>`;
+            container.innerHTML = html;
+            
+            lucide.createIcons();
+        }
+
+        renderTracker();
+    </script>
+</body>
+</html>
